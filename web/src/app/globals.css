@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --bg-start: #f8fafc;
+  --bg-end: #eef2ff;
+  --text-strong: #0f172a;
+  --text-primary: #1e293b;
+  --text-muted: #475569;
+  --accent-primary: #4f46e5;
+  --surface-base: rgba(255, 255, 255, 0.88);
+  --surface-muted: rgba(255, 255, 255, 0.7);
+  --border-subtle: rgba(148, 163, 184, 0.3);
+  --border-faint: rgba(148, 163, 184, 0.2);
+  --stroke-color: rgba(255, 255, 255, 0.8);
+
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: linear-gradient(160deg, var(--bg-start), var(--bg-end));
+}
+
+body {
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#__next {
+  min-height: 100vh;
+}
